@@ -69,3 +69,17 @@ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 ```
 brew install imagemagick
 ```
+
+# Step 8. Install Git-Flow
+
+```
+$ brew install git-flow
+```
+
+- git-flow for Linux: [Link](https://github.com/nvie/gitflow/wiki/Linux)
+
+- git-flow for Windows: [Link](https://github.com/nvie/gitflow/wiki/Windows)
+
+### Set git flow:
+
+- [Git Flow](http://nvie.com/posts/a-successful-git-branching-model/)
