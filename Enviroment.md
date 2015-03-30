@@ -73,7 +73,7 @@ brew install imagemagick
 # Step 8. Install Git-Flow
 
 ```
-$ brew install git-flow
+brew install git-flow
 ```
 
 - git-flow for Linux: [Link](https://github.com/nvie/gitflow/wiki/Linux)
