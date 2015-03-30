@@ -1,0 +1,62 @@
+Max OS version: 10.10 (Yosemite)
+
+# Step 1. Install Command line tools
+
+open terminal
+
+```shell
+xcode-select --install
+```
+
+# Step 2. Install [Homebrew](http://brew.sh/)
+
+```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+After install homebrew, run command below to check your environments:
+
+```
+brew doctor
+```
+
+# Step 3. Install [oh my zsh](https://github.com/robbyrussell/oh-my-zsh)
+
+```
+curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh | sh
+```
+
+# Step 4. Install [Rbenv](https://github.com/sstephenson/rbenv)
+
+```
+touch .gemrc | echo "gem: --no-ri --no-rdoc" >> .gemrc
+brew update
+brew install rbenv ruby-build
+echo 'eval "$(rbenv init -)"' >> ~/.zshrc
+rbenv install 2.2.1
+rbenv global 2.2.1
+rbenv rehash
+gem install bundler
+rbenv rehash
+```
+
+# Step 5. Install git
+```
+$ brew install git
+```
+
+Establish ssh connection:
+
+[https://help.github.com/articles/generating-ssh-keys](https://help.github.com/articles/generating-ssh-keys)
+
+# Step 6. Install Postgres
+
+```
+$ brew install postgres
+```
+
+# Step 7. Install ImageMagick
+
+```
+$ brew install imagemagick
+```
