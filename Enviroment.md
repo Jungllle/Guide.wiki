@@ -42,7 +42,11 @@ rbenv rehash
 
 # Step 5. Install git
 ```
-$ brew install git
+brew install git
+git config --global color.ui true
+git config --global user.name "YOUR NAME"
+git config --global user.email "YOUR@EMAIL.com"
+ssh-keygen -t rsa -C "YOUR@EMAIL.com"
 ```
 
 Establish ssh connection:
@@ -52,11 +56,16 @@ Establish ssh connection:
 # Step 6. Install Postgres
 
 ```
-$ brew install postgres
+brew install postgres
+# To have launchd start postgresql at login:
+ln -sfv /usr/local/opt/postgresql/*plist ~/Library/LaunchAgents
+
+# Then to load postgresql now:
+launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
 ```
 
 # Step 7. Install ImageMagick
 
 ```
-$ brew install imagemagick
+brew install imagemagick
 ```
