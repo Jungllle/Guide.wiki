@@ -83,3 +83,10 @@ brew install git-flow
 ### Set git flow:
 
 - [Git Flow](http://nvie.com/posts/a-successful-git-branching-model/)
+
+# Step 9. Install [http://pow.cx/](pow) & [powder](https://github.com/Rodreegez/powder)
+
+```
+curl get.pow.cx | sh
+gem install powder
+```
